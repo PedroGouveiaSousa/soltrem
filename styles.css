@@ -366,3 +366,35 @@ button{font:inherit;cursor:pointer}
  .card-warning-message{font-size:11px}
  .card-warning-message strong{font-size:12px}
 }
+
+/* Prato do Dia — quadro inteiro, sem cortes nem zoom. */
+.daily-plate-notice{
+  display:block;
+  box-sizing:border-box;
+  width:min(100%,460px);
+  margin:17px auto 0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  height:auto;
+  aspect-ratio:auto;
+  overflow:visible;
+  box-shadow:none;
+}
+.daily-plate-notice img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1/1;
+  object-fit:contain;
+  object-position:center;
+  border-radius:3px;
+  box-shadow:0 4px 12px rgb(39 27 12 / 12%),0 12px 24px rgb(39 27 12 / 9%);
+}
+@media(max-width:700px){
+  .daily-plate-notice{width:100%;margin-top:14px}
+}
+@media(max-width:355px){
+  .daily-plate-notice{margin-top:12px}
+}

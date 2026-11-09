@@ -35,3 +35,30 @@ As funcionalidades anteriores (incluindo o QR próprio da Revolut) mantêm-se ig
 
 ## v21 — ordem dos pagamentos
 O aviso «Não temos terminal de pagamento» aparece antes do título «Como preferes pagar?». Sem outras mudanças de design ou funcionalidades.
+
+
+## Prato do Dia — atualização premium
+Mantida a base v21. Dentro da área de menus, um aviso compacto apresenta o cartaz premium aprovado da Coral com a mensagem sobre o Prato do Dia. O aviso é meramente informativo: não é um botão, não tem links, não abre imagens nem permite ampliar. Nenhum prato ou preço é anunciado como fixo.
+
+
+## Atualização — quadro quadrado legível
+- Na área de menus da v21, abaixo da Sandes da Época, apenas o cartaz quadrado da Coral com o prato e todo o texto *dentro da imagem*.
+- A imagem ocupa 322 × 322 px (ou a largura disponível em ecrãs mais estreitos), sem título/descrição repetidos fora do quadro.
+- O cartaz é estático: não tem link, zoom, botão nem ação de ampliar.
+- Restante site, menus, pagamentos e Wi-Fi mantidos.
+
+
+## Quadro com moldura completa
+O cartaz do Prato do Dia foi recriado para que a moldura esteja inteiramente visível dentro da imagem, com texto e prato intactos. O CSS mantém object-fit: contain, sem recorte, e o aviso permanece estático.
+
+## Atualização de 9 de novembro de 2026
+- Substituído o cartaz do Prato do Dia pela versão aprovada com **9 €** em destaque.
+- Substituído o cartaz da Sandes da Época pela nova imagem natalícia enviada pelo cliente.
+- Atualizada também a fotografia de destaque da Sandes da Época na página inicial.
+- Prato do Dia permanece informativo e estático, sem link, botão ou ampliação.
+- Preservados os menus de comidas e bebidas, contactos, Wi-Fi e pagamentos.
+
+## Correção Sandes da Época
+- Cartaz natalício substituído pela versão final aprovada, com a carcaça de carne vinha d’alhos corrigida no lado esquerdo.
+- Miniatura da Sandes da Época atualizada na página inicial.
+- Mantido o Prato do Dia a 9 € e restante site.
